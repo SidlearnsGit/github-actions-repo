@@ -7,4 +7,6 @@ jobs:
       - name: step-01
         run: echo "this step is part of first-job1"
       - name: step-02
-        run: echo "The steps are executed successfully - Bye!"
+        run: | 
+               echo "step-02 is executed and automations looks good."
+               echo "The steps are executed successfully - Bye!"
